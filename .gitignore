@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+
+# Secrets
+.env
+
+# Runtime outputs (gitignore — regenerated each run)
+logs/
+progress.json
+category_cache.json
+
+# Product data (may contain personal info / large images)
+server_data/
+
+# IDE & tools
+.vscode/
+.idea/
+.claude/

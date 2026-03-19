@@ -1,0 +1,14 @@
+[project]
+name = "facebook-auto-listing"
+version = "0.1.0"
+description = "Automated Facebook Marketplace batch listing tool via Playwright CDP"
+requires-python = ">=3.13"
+dependencies = [
+    "google-genai>=1.67.0",
+    "pillow>=12.1.1",
+    "playwright>=1.58.0",
+    "python-dotenv>=1.2.2",
+]
+
+[project.scripts]
+fb-list = "main:main"
